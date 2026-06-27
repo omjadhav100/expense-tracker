@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1782569896,
+        "title": "Lunch",
+        "category": "food",
+        "amount": 150.0,
+        "date": "2026-06-27 19:48"
+    },
+    {
+        "id": 1782570408,
+        "title": "bus ticket",
+        "category": "travel",
+        "amount": 40.0,
+        "date": "2026-06-27 19:56"
+    },
+    {
+        "id": 1782570423,
+        "title": "electricity bill",
+        "category": "bills",
+        "amount": 800.0,
+        "date": "2026-06-27 19:57"
+    }
+]
